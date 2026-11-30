@@ -14,7 +14,7 @@
   "dependencies": {
     "@tailwindcss/typography": "^0.5.20",
     "gray-matter": "^4.0.3",
-    "next": "16.4.3",
+    "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "rehype-autolink-headings": "^7.1.0",
@@ -37,7 +37,7 @@
     "@types/node": "^26",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "eslint": "^10",
+    "eslint": "^10.16.0",
     "eslint-config-next": "16.4.3",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
